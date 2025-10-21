@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Menu?>
+<?import javafx.scene.control.MenuBar?>
+<?import javafx.scene.control.MenuItem?>
+
+<MenuBar xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="org.project.controllers.MenuController">
+    <Menu text="KPIs">
+        <MenuItem text="View KPIs" onAction="#showViewKPIs" />
+        <MenuItem text="Create KPIs" onAction="#showCreateKPIs" />
+    </Menu>
+    <Menu text="Reports">
+        <MenuItem text="View Reports" onAction="#showViewReports" />
+        <MenuItem text="Create Reports" onAction="#showCreateReports" />
+    </Menu>
+    <Menu text="Notification">
+        <MenuItem text="Create Notification" onAction="#showCreateNotifications" />
+        <MenuItem text="View Notification" onAction="#showViewNotifications" />
+    </Menu>
+    <Menu text="Dashboard">
+        <MenuItem text="Choose Dashboards" onAction="#showChooseDashboard" />
+        <MenuItem text="Create Dashboards" onAction="#showCreateDashboard" />
+    </Menu>
+    <Menu text="Changes">
+        <MenuItem text="Changes" onAction="#showChanges" />
+    </Menu>
+    <Menu text="Help">
+        <MenuItem text="About" onAction="#handleAbout" />
+    </Menu>
+</MenuBar>

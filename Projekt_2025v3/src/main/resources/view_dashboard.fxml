@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.chart.CategoryAxis?>
+<?import javafx.scene.chart.LineChart?>
+<?import javafx.scene.chart.NumberAxis?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Hyperlink?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.layout.ColumnConstraints?>
+<?import javafx.scene.layout.GridPane?>
+<?import javafx.scene.layout.RowConstraints?>
+
+<GridPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="500.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="org.project.controllers.ViewDashboardController">
+    <fx:include source="menu.fxml" GridPane.columnIndex="0" GridPane.columnSpan="2" GridPane.rowIndex="0" />
+
+    <Label text="Dashboard ID: " GridPane.columnIndex="0" GridPane.rowIndex="1" />
+    <Label fx:id="dashboardIdLabel" GridPane.columnIndex="1" GridPane.rowIndex="1" />
+    <Label text="Creator: " GridPane.columnIndex="0" GridPane.rowIndex="2" />
+    <Label fx:id="creatorLabel" GridPane.columnIndex="1" GridPane.rowIndex="2" />
+
+    <LineChart fx:id="kpiChart" title="KPI Values" GridPane.columnIndex="0" GridPane.columnSpan="2" GridPane.rowIndex="3">
+        <xAxis>
+            <CategoryAxis label="KPI Name" />
+        </xAxis>
+        <yAxis>
+            <NumberAxis label="Value" />
+        </yAxis>
+    </LineChart>
+
+    <Label text="Report: " GridPane.columnIndex="0" GridPane.rowIndex="4" />
+    <Hyperlink fx:id="reportLink" GridPane.columnIndex="1" GridPane.rowIndex="4" />
+
+    <Label text="Notification: " GridPane.columnIndex="0" GridPane.rowIndex="5" />
+    <Hyperlink fx:id="notificationLink" GridPane.columnIndex="1" GridPane.rowIndex="5" />
+   <Button onAction="#refreshDashboard" mnemonicParsing="false" prefHeight="39.0" prefWidth="85.0" text="Refresh" GridPane.columnIndex="1" GridPane.halignment="RIGHT" GridPane.rowIndex="4" GridPane.rowSpan="2">
+      <GridPane.margin>
+         <Insets right="70.0" />
+      </GridPane.margin>
+   </Button>
+   <columnConstraints>
+      <ColumnConstraints />
+      <ColumnConstraints prefWidth="520.0" />
+   </columnConstraints>
+   <rowConstraints>
+      <RowConstraints />
+      <RowConstraints />
+      <RowConstraints />
+      <RowConstraints />
+      <RowConstraints />
+      <RowConstraints />
+   </rowConstraints>
+</GridPane>

@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.ColumnConstraints?>
+<?import javafx.scene.layout.GridPane?>
+<?import javafx.scene.layout.RowConstraints?>
+
+<GridPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="500.0" prefWidth="900.0" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="org.project.controllers.ViewKPIsController">
+    <fx:include source="menu.fxml" GridPane.columnIndex="0" GridPane.columnSpan="2147483647" GridPane.rowIndex="0" GridPane.valignment="TOP" />
+    <TextField fx:id="searchField" prefHeight="38.0" prefWidth="327.0" promptText="Search..." GridPane.columnIndex="1" GridPane.rowIndex="1" />
+    <Button mnemonicParsing="false" onAction="#searchKPIs" prefHeight="38.0" prefWidth="68.0" text="Search" GridPane.columnIndex="2" GridPane.halignment="CENTER" GridPane.rowIndex="1" GridPane.valignment="TOP" />
+    <TableView fx:id="kpisTable" prefHeight="369.0" prefWidth="788.0" GridPane.columnIndex="1" GridPane.columnSpan="2" GridPane.rowIndex="3">
+        <columns>
+            <TableColumn fx:id="kpiIdColumn" prefWidth="75.0" text="ID" />
+            <TableColumn fx:id="kpiNameColumn" prefWidth="136.0" text="NAME" />
+            <TableColumn fx:id="kpiDescriptionColumn" prefWidth="315.0" text="DESCRIPTION" />
+            <TableColumn fx:id="kpiCategoryColumn" prefWidth="99.0" text="CATEGORY" />
+            <TableColumn fx:id="kpiTargetColumn" prefWidth="79.0" text="TARGET" />
+            <TableColumn fx:id="kpiCurrentColumn" prefWidth="76.0" text="CURRENT" />
+            <TableColumn fx:id="kpiCreationColumn" prefWidth="119.0" text="CREATION" />
+        </columns>
+    </TableView>
+    <Button mnemonicParsing="false" onAction="#deleteKPI" prefHeight="50.0" prefWidth="105.0" text="Delete KPI" GridPane.columnIndex="1" GridPane.halignment="CENTER" GridPane.rowIndex="4" />
+    <Button mnemonicParsing="false" onAction="#refreshKPIs" prefHeight="50.0" prefWidth="105.0" text="Refresh" GridPane.columnIndex="2" GridPane.halignment="CENTER" GridPane.rowIndex="4" />
+    <columnConstraints>
+        <ColumnConstraints />
+        <ColumnConstraints maxWidth="450.0" minWidth="313.0" prefWidth="450.0" />
+        <ColumnConstraints maxWidth="450.0" minWidth="400.0" prefWidth="450.0" />
+    </columnConstraints>
+    <rowConstraints>
+        <RowConstraints />
+        <RowConstraints />
+        <RowConstraints />
+        <RowConstraints />
+        <RowConstraints minHeight="10.0" prefHeight="90.0" />
+    </rowConstraints>
+</GridPane>

@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.ColumnConstraints?>
+<?import javafx.scene.layout.GridPane?>
+<?import javafx.scene.layout.RowConstraints?>
+
+<GridPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="500.0" prefWidth="900.0" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="org.project.controllers.ViewNotificationsController">
+    <fx:include source="menu.fxml" GridPane.columnIndex="0" GridPane.columnSpan="2147483647" GridPane.rowIndex="0" />
+   <TextField fx:id="searchField" promptText="Search..." GridPane.columnIndex="1" GridPane.rowIndex="1" />
+   <Button mnemonicParsing="false" onAction="#searchNotifications" prefHeight="35.0" prefWidth="75.0" text="Search" GridPane.columnIndex="2" GridPane.halignment="CENTER" GridPane.rowIndex="1" />
+   <TableView fx:id="notificationsTable" prefHeight="200.0" prefWidth="200.0" GridPane.columnIndex="1" GridPane.columnSpan="2147483647" GridPane.rowIndex="2">
+     <columns>
+       <TableColumn fx:id="notificationIdColumn" prefWidth="59.0" text="ID" />
+       <TableColumn fx:id="notificationTitleColumn" prefWidth="257.0" text="TITLE" />
+         <TableColumn fx:id="reportIdColumn" prefWidth="198.0" text="REPORT ID" />
+         <TableColumn fx:id="notificationPriorityColumn" prefWidth="85.0" text="PRIORITY" />
+         <TableColumn fx:id="notificationTypeColumn" prefWidth="76.0" text="TYPE" />
+         <TableColumn fx:id="streetNameColumn" prefWidth="123.0" text="STREET NAME" />
+         <TableColumn fx:id="streetNumberColumn" prefWidth="101.0" text="STREET NUMBER" />
+     </columns>
+   </TableView>
+   <Button mnemonicParsing="false" onAction="#deleteNotification" prefHeight="50.0" prefWidth="120.0" text="Delete Notification" GridPane.columnIndex="1" GridPane.halignment="CENTER" GridPane.rowIndex="3" />
+   <Button mnemonicParsing="false" onAction="#refreshNotifications" prefHeight="50.0" prefWidth="120.0" text="Refresh" GridPane.columnIndex="2" GridPane.halignment="CENTER" GridPane.rowIndex="3" />
+   <columnConstraints>
+      <ColumnConstraints />
+      <ColumnConstraints minWidth="450.0" />
+      <ColumnConstraints minWidth="450.0" prefWidth="100.0" />
+   </columnConstraints>
+   <rowConstraints>
+      <RowConstraints />
+      <RowConstraints minHeight="15.0" prefHeight="35.0" />
+      <RowConstraints maxHeight="60.0" minHeight="350.0" prefHeight="31.0" />
+      <RowConstraints maxHeight="29.0" minHeight="90.0" prefHeight="29.0" />
+   </rowConstraints>
+
+</GridPane>
